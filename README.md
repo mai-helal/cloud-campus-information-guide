@@ -9,8 +9,10 @@ The Cloud Campus Information Guide is a proposed cloud-based solution that helps
 Students, especially new students, may face difficulties finding university buildings, departments, classrooms, and available services. This can lead to confusion and wasted time.
 
 ## 💡 Proposed Solution
-We propose a cloud-based campus information guide that organizes important university information and makes it accessible to students and visitors.
-
+- A cloud-based campus information guide for students and visitors.
+- Provides information about university buildings, departments, and classrooms.
+- Lists the available university services and facilities.
+- Accessible from different devices and locations through the cloud.
 ## 🎯 Project Objectives
 - Provide information about university buildings and departments.
 - Help students locate classrooms and facilities.
